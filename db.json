@@ -1,0 +1,76 @@
+{
+    "platos": [
+      {
+        "id": 1,
+        "nombre": "Muzzarella",
+        "precio": 10000,
+        "categoria": 1
+      },
+      {
+        "id": 2,
+        "nombre": "Fugazza con Jamón",
+        "precio": 12500,
+        "categoria": 1
+      },
+      {
+        "id": 3,
+        "nombre": "Calabresa",
+        "precio": 11500,
+        "categoria": 1
+      },
+      {
+        "id": 4,
+        "nombre": "Muzza Napolitana",
+        "precio": 12000,
+        "categoria": 1
+      },
+      {
+        "id": 5,
+        "nombre": "Sanguche de Milanesa Completo",
+        "precio": 15000,
+        "categoria": 2
+      },
+      {
+        "id": 6,
+        "nombre": "Sanguche de Suprema Completo",
+        "precio": 14000,
+        "categoria": 2
+      },
+      {
+        "id": 7,
+        "nombre": "Papas Fritas",
+        "precio": 6000,
+        "categoria": 3
+      },
+      {
+        "id": 8,
+        "nombre": "Ensalada",
+        "precio": 7000,
+        "categoria": 3
+      },
+      {
+        "id": 9,
+        "nombre": "Milanensa Napolitana",
+        "precio": 15500,
+        "categoria": 2
+      },
+      {
+        "id": 10,
+        "nombre": "Suprema Napolitana",
+        "precio": 15000,
+        "categoria": 2
+      },
+      {
+        "id": 11,
+        "nombre": "Muzza Jamón y Morrón",
+        "precio": 12500,
+        "categoria": 1
+      },
+      {
+        "id": 12,
+        "nombre": "Muzza Mixta",
+        "precio": 14000,
+        "categoria": 1
+      }
+    ]
+  }
